@@ -10,9 +10,6 @@ Part of the [Orbit framework](https://github.com/galaxy-orbit/packages) — a Ne
 ```bash
 bun add @galaxy-stack/orbit-terminus
 ```
-
-# @galaxy-stack/orbit-terminus
-
 ## Mô tả
 Module Health Check cho Orbit, giúp kiểm tra tình trạng của ứng dụng và các dependencies.
 
