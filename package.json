@@ -1,6 +1,6 @@
 {
   "name": "@galaxy-stack/orbit-terminus",
-  "version": "0.1.12",
+  "version": "0.1.13",
   "description": "Health check module for Orbit framework",
   "type": "module",
   "main": "./dist/index.js",
@@ -20,7 +20,7 @@
     "changeset": "changeset"
   },
   "dependencies": {
-    "@galaxy-stack/orbit-core": "^0.4.0"
+    "@galaxy-stack/orbit-core": "^0.5.0"
   },
   "devDependencies": {
     "drizzle-orm": "^0.45.2",
